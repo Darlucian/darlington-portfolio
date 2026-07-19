@@ -2,19 +2,19 @@ import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/
 import { Line, Row, Text } from "@once-ui-system/core";
 
 const person: Person = {
-  firstName: "Selene",
-  lastName: "Yu",
-  name: `Selene Yu`,
-  role: "Design Engineer",
-  avatar: "/images/avatar.jpg",
-  email: "example@gmail.com",
-  location: "Asia/Jakarta", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
-  languages: ["English", "Bahasa"], // optional: Leave the array empty if you don't want to display languages
+  firstName: "Darlington",
+  lastName: "Iroegbu",
+  name: `Darlington Iroegbu`,
+  role: "Full-Stack Engineer • Building toward Product Engineering",
+  avatar: "/images/avata.jpg",
+  email: "iroegbudarlington0@gmail.com",
+  location: "Africa/Lagos", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
+  languages: ["English", "Espanol"], // optional: Leave the array empty if you don't want to display languages
   locale: "en", // BCP 47 language tag for the HTML lang attribute, e.g., 'en', 'ja', 'zh-TW'
 };
 
 const newsletter: Newsletter = {
-  display: true,
+  display: false,
   title: <>Subscribe to {person.firstName}'s Newsletter</>,
   description: <>My weekly newsletter about creativity and engineering</>,
 };
@@ -26,25 +26,25 @@ const social: Social = [
   {
     name: "GitHub",
     icon: "github",
-    link: "https://github.com/once-ui-system",
+    link: "https://github.com/Darlucian",
     essential: true,
   },
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/company/once-ui/",
+    link: "www.linkedin.com/in/darlington-iroegbu-87b836293/",
     essential: true,
   },
   {
     name: "Instagram",
     icon: "instagram",
-    link: "https://www.instagram.com/once_ui/",
+    link: "https://www.instagram.com/Dar_Ling_Khan",
     essential: false,
   },
   {
-    name: "Threads",
-    icon: "threads",
-    link: "https://www.threads.com/@once_ui",
+    name: "X",
+    icon: "twitter",
+    link: "https://www.x.com/wunderfashy",
     essential: true,
   },
   {
@@ -61,15 +61,15 @@ const home: Home = {
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Building bridges between design and code</>,
+  headline: <>Building useful products with AI-assisted speed.</>,
   featured: {
     display: true,
     title: (
       <Row gap="12" vertical="center">
-        <strong className="ml-4">Once UI</strong>{" "}
+        <strong className="ml-4">Explore</strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
         <Text marginRight="4" onBackground="brand-medium">
-          Featured work
+          Highlights
         </Text>
       </Row>
     ),
@@ -77,8 +77,8 @@ const home: Home = {
   },
   subline: (
     <>
-      I'm {person.firstName}, a {person.role.toLowerCase()} at{" "}
-      <Text as="span" size="xl" weight="strong">ONCE UI</Text>, where I craft intuitive <br /> user experiences. After hours, I build my own projects.
+      I'm {person.firstName}, a {person.role.toLowerCase()} passionate about{" "}
+      <Text as="span" size="xl" weight="strong">Offering Value.</Text> I build, collaborate, teach and deliver with strong product instincts, clean execution, <br />and practical use of AI to move faster without losing quality.
     </>
   ),
 };
@@ -104,9 +104,9 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        {person.firstName} is a {person.location.split("/")[1]?.replace("_", " ")}-based {person.role.toLowerCase()} with a passion for transforming complex challenges
-        into simple, elegant design solutions. Their work spans digital interfaces, interactive
-        experiences, and the convergence of design and technology.
+        {person.firstName} is a {person.location.split("/")[1]?.replace("_", " ")}-based {person.role.toLowerCase()} with a passion for learning and taking on challenging tasks and then transforming complex challenges
+        into simple, elegant solutions. My work spans across building digital interfaces, interactive
+        experiences, IT Support. My other skills include video editing, content writing, account management, graphic design.
       </>
     ),
   },
@@ -115,41 +115,40 @@ const about: About = {
     title: "Work Experience",
     experiences: [
       {
-        company: "FLY",
-        timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        company: "Demo Bank Website",
+        timeframe: "Two Months",
+        role: "Senior Full-Stack Engineer",
         achievements: [
           <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user
+            Redesigned the UI/UX for the demo finstack platform, resulting in a 20% increase in user
             engagement and 30% faster load times.
           </>,
           <>
-            Spearheaded the integration of AI tools into design workflows, enabling designers to
-            iterate 50% faster.
+            Optimized Database queries, improving response time by 50%.
           </>,
         ],
         images: [
           // optional: leave the array empty if you don't want to display images
           {
-            src: "/images/projects/project-01/cover-01.jpg",
-            alt: "Once UI Project",
+            src: "/images/projects/project-01/image-001.png",
+            alt: "Darlington's Backend Project",
             width: 16,
             height: 9,
           },
         ],
       },
       {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
+        company: "Excelerate",
+        timeframe: "One Month",
+        role: "Mobile App Development Intern",
         achievements: [
           <>
-            Developed a design system that unified the brand across multiple platforms, improving
-            design consistency by 40%.
+            Developed and coordinated a system that unified the brand across multiple platforms, improving
+            app's consistency by 40%.
           </>,
           <>
-            Led a cross-functional team to launch a new product line, contributing to a 15% increase
-            in overall company revenue.
+            Led a cross-functional team to launch a new product line, contributing to a 15% improvement
+            in overall company's product launch.
           </>,
         ],
         images: [],
@@ -158,15 +157,20 @@ const about: About = {
   },
   studies: {
     display: true, // set to false to hide this section
-    title: "Studies",
+    title: "Achievements",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
+        name: "Software Development",
+        description: <>Learnt NextJS and built a functional web application in less than 3 weeks.</>,
+        
       },
       {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+        name: "Account Management",
+        description: <>Built a clients dying brand from scratch and grew traffic to four million views in less than 30 days.</>,
+      },
+      {
+        name: "Leads Expert",
+        description: <>Boosted a Healthcare Agency customer base and recorded 15% increase in prospects and longterm customers.</>
       },
     ],
   },
@@ -177,7 +181,7 @@ const about: About = {
       {
         title: "Figma",
         description: (
-          <>Able to prototype in Figma with Once UI with unnatural speed.</>
+          <>Fully able to design, prototype and collaborate with engineers in Figma and deliver with unnatural speed.</>
         ),
         tags: [
           {
@@ -188,13 +192,34 @@ const about: About = {
         // optional: leave the array empty if you don't want to display images
         images: [
           {
-            src: "/images/projects/project-01/cover-02.jpg",
+            src: "/images/projects/project-01/cover-003.png",
             alt: "Project image",
             width: 16,
             height: 9,
           },
           {
-            src: "/images/projects/project-01/cover-03.jpg",
+            src: "/images/projects/project-01/cover-004.png",
+            alt: "Project image",
+            width: 16,
+            height: 9,
+          },
+        ],
+      },
+        {
+        title: "Video Editing",
+        description: (
+          <>I make small moments come to life, whether it's Vlogs, Ads, Content, etc. Additionally I handle end-to-end production, from FILMING to EDITING to DESIGNING to POSTING your content.</>
+        ),
+        tags: [
+          {
+            name: "Video Editor",
+            icon: "rocket",
+          },
+        ],
+        // optional: leave the array empty if you don't want to display images
+        images: [
+          {
+            src: "/images/projects/project-01/fr.png",
             alt: "Project image",
             width: 16,
             height: 9,
@@ -202,9 +227,9 @@ const about: About = {
         ],
       },
       {
-        title: "Next.js",
+        title: "Saas Builder/Support",
         description: (
-          <>Building next gen apps with Next.js + Once UI + Supabase.</>
+          <>Currently building next gen apps with Next.js + Framer. With my knowledge in engineering and IT support, I would serve as a bridge on both end to improve production and delivery speed by 35%.</>
         ),
         tags: [
           {
@@ -216,14 +241,14 @@ const about: About = {
             icon: "nextjs",
           },
           {
-            name: "Supabase",
-            icon: "supabase",
+            name: "IT Support",
+            icon: "globe",
           },
         ],
         // optional: leave the array empty if you don't want to display images
         images: [
           {
-            src: "/images/projects/project-01/cover-04.jpg",
+            src: "/images/projects/project-01/img-001.png",
             alt: "Project image",
             width: 16,
             height: 9,
@@ -232,6 +257,7 @@ const about: About = {
       },
     ],
   },
+  // add other skills
 };
 
 const blog: Blog = {
@@ -255,48 +281,48 @@ const work: Work = {
 const gallery: Gallery = {
   path: "/gallery",
   label: "Gallery",
-  title: `Photo gallery – ${person.name}`,
-  description: `A photo collection by ${person.name}`,
+  title: `Design gallery – ${person.name}`,
+  description: `UI Deisgn collection by ${person.name}`,
   // Images by https://lorant.one
   // These are placeholder images, replace with your own
   images: [
     {
-      src: "/images/gallery/horizontal-1.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/vertical-4.jpg",
+      src: "/images/gallery/mk-002.jpg",
       alt: "image",
       orientation: "vertical",
     },
     {
-      src: "/images/gallery/horizontal-3.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/vertical-1.jpg",
+      src: "/images/gallery/ve-001.png",
       alt: "image",
       orientation: "vertical",
     },
     {
-      src: "/images/gallery/vertical-2.jpg",
+      src: "/images/gallery/ve-004.jpg",
+      alt: "image",
+      orientation: "horizontal",
+    },
+    {
+      src: "/images/gallery/ve-003.jpg",
       alt: "image",
       orientation: "vertical",
     },
     {
-      src: "/images/gallery/horizontal-2.jpg",
+      src: "/images/gallery/ve-002.png",
+      alt: "image",
+      orientation: "vertical",
+    },
+    {
+      src: "/images/gallery/mk-001.jpg",
       alt: "image",
       orientation: "horizontal",
     },
     {
-      src: "/images/gallery/horizontal-4.jpg",
+      src: "/images/gallery/cf-002.jpg",
       alt: "image",
-      orientation: "horizontal",
+      orientation: "vertical",
     },
     {
-      src: "/images/gallery/vertical-3.jpg",
+      src: "/images/gallery/cf-001.jpg",
       alt: "image",
       orientation: "vertical",
     },
