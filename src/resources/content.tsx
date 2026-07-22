@@ -32,7 +32,7 @@ const social: Social = [
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "www.linkedin.com/in/darlington-iroegbu-87b836293/",
+    link: "https://www.linkedin.com/in/darlington-iroegbu-87b836293/",
     essential: true,
   },
   {
