@@ -61,7 +61,7 @@ const home: Home = {
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Building useful products with AI-assisted speed.</>,
+  headline: <>Talented Software Engineer.</>,
   featured: {
     display: true,
     title: (
@@ -104,9 +104,7 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        {person.firstName} is a {person.location.split("/")[1]?.replace("_", " ")}-based {person.role.toLowerCase()} with a passion for learning and taking on challenging tasks and then transforming complex challenges
-        into simple, elegant solutions. My work spans across building digital interfaces, interactive
-        experiences, IT Support. My other skills include video editing, content writing, account management, graphic design.
+        {person.firstName} is a {person.location.split("/")[1]?.replace("_", " ")}-based {person.role.toLowerCase()} I’m a full-stack developer in Nigeria building AI-powered products with Next.js, TypeScript, and Supabase. I’m working toward a product engineer role, with a Flutter internship behind me and AWS skills in progress. I like turning vague problems into things people can use.
       </>
     ),
   },
@@ -130,7 +128,7 @@ const about: About = {
         images: [
           // optional: leave the array empty if you don't want to display images
           {
-            src: "/images/projects/project-01/image-001.png",
+            src: "/images/projects/project-01/lacy.jpg",
             alt: "Darlington's Backend Project",
             width: 16,
             height: 9,
@@ -192,40 +190,15 @@ const about: About = {
         // optional: leave the array empty if you don't want to display images
         images: [
           {
-            src: "/images/projects/project-01/cover-003.png",
+            src: "/images/projects/project-01/crypt.jpg",
             alt: "Project image",
             width: 16,
             height: 9,
           },
-          {
-            src: "/images/projects/project-01/cover-004.png",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
+           
         ],
       },
-        {
-        title: "Video Editing",
-        description: (
-          <>I make small moments come to life, whether it's Vlogs, Ads, Content, etc. Additionally I handle end-to-end production, from FILMING to EDITING to DESIGNING to POSTING your content.</>
-        ),
-        tags: [
-          {
-            name: "Video Editor",
-            icon: "rocket",
-          },
-        ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/fr.png",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
-      },
+        
       {
         title: "Saas Builder/Support",
         description: (
@@ -248,7 +221,7 @@ const about: About = {
         // optional: leave the array empty if you don't want to display images
         images: [
           {
-            src: "/images/projects/project-01/img-001.png",
+            src: "/images/projects/project-01/mc.jpg",
             alt: "Project image",
             width: 16,
             height: 9,
@@ -287,19 +260,19 @@ const gallery: Gallery = {
   // These are placeholder images, replace with your own
   images: [
     {
-      src: "/images/gallery/mk-002.jpg",
+      src: "/images/gallery/pf.jpg",
       alt: "image",
       orientation: "vertical",
     },
     {
-      src: "/images/gallery/ve-001.png",
+      src: "/images/gallery/vb.jpg",
       alt: "image",
       orientation: "vertical",
     },
     {
-      src: "/images/gallery/ve-004.jpg",
+      src: "/images/gallery/ivf.jpg",
       alt: "image",
-      orientation: "horizontal",
+      orientation: "vertical",
     },
     {
       src: "/images/gallery/ve-003.jpg",
