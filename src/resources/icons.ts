@@ -27,9 +27,20 @@ import {
   SiNextdotjs,
   SiFigma,
   SiSupabase,
+  SiAnthropic,
+  SiCanva,
+  SiGit,
+  SiVercel,
+  SiAtlassian,
+  SiPython,
+  SiPhp,
+  SiReact,
+  SiHubspot,
+  SiSlack,
+  SiTailwindcss,
 } from "react-icons/si";
 
-import { FaDiscord, FaGithub, FaLinkedin, FaX, FaThreads, FaInstagram, FaXTwitter, FaFacebook, FaPinterest, FaWhatsapp, FaReddit, FaTelegram, } from "react-icons/fa6";
+import { FaClone, FaDiscord, FaGithub, FaLinkedin, FaX, FaThreads, FaInstagram, FaXTwitter, FaFacebook, FaPinterest, FaWhatsapp, FaReddit, FaTelegram, } from "react-icons/fa6";
 
 export const iconLibrary: Record<string, IconType> = {
   arrowUpRight: HiArrowUpRight,
@@ -64,6 +75,18 @@ export const iconLibrary: Record<string, IconType> = {
   reddit: FaReddit,
   telegram: FaTelegram,
   instagram: FaInstagram,
+  php: SiPhp,
+  python: SiPython,
+  anthropic: SiAnthropic,
+  canva: SiCanva,
+  git: SiGit,
+  vercel: SiVercel,
+  atlassian: SiAtlassian,
+  clone: FaClone,
+  react: SiReact,
+  hubspot: SiHubspot,
+  slack: SiSlack,
+  tailwind: SiTailwindcss,
 };
 
 export type IconLibrary = typeof iconLibrary;

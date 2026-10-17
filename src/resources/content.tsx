@@ -61,7 +61,7 @@ const home: Home = {
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Talented Software Engineer.</>,
+  headline: <>Product engineer. Design to deployment.</>,
   featured: {
     display: true,
     title: (
@@ -77,9 +77,8 @@ const home: Home = {
   },
   subline: (
     <>
-      I'm {person.firstName}, a {person.role.toLowerCase()} passionate about{" "}
-      <Text as="span" size="xl" weight="strong">Offering Value.</Text> I build, collaborate, teach and deliver with strong product instincts, clean execution, <br />and practical use of AI to move faster without losing quality.
-    </>
+      I'm {person.firstName}, a {person.role.toLowerCase()} roles.{" "}
+      I build, design, and ship web products end to end, most recently Brandify, an AI-powered tool for creators. I care about clean execution and clear product thinking, and I use AI practically to move faster without cutting quality. Open to remote roles at startups    </>
   ),
 };
 
@@ -177,7 +176,7 @@ const about: About = {
     title: "Technical skills",
     skills: [
       {
-        title: "Figma",
+        title: "Frontend Design",
         description: (
           <>Fully able to design, prototype and collaborate with engineers in Figma and deliver with unnatural speed.</>
         ),
@@ -186,6 +185,22 @@ const about: About = {
             name: "Figma",
             icon: "figma",
           },
+             {
+            name: "React",
+            icon: "react",
+          },
+          {
+            name: "Nextjs",
+            icon: "nextjs",
+          },
+            {
+            name: "TailwiCSS",
+            icon: "tailwind",
+          },
+  
+  
+          
+          
         ],
         // optional: leave the array empty if you don't want to display images
         images: [
@@ -198,20 +213,74 @@ const about: About = {
            
         ],
       },
+       {
+        title: "AI & Cloud",
+        description: (
+          <>Leverage AI tools like claude to improve speed and refine projects. Flexible and able to adapt to any project environment.</>
+        ),
+        tags: [
+          {
+            name: "Vercel",
+            icon: "vercel",
+          },
+          {
+            name: "Google Gemini",
+            icon: "globe",
+          },
+           {
+            name: "Claude",
+            icon: "anthropic",
+          },
+        ],
+        // optional: leave the array empty if you don't want to display images
+        images: [
+         
+           
+        ],
+      },
+        {
+        title: "Backend & Data",
+        description: (
+          <>Able to engineer authentication, security and data handling securely.</>
+        ),
+        tags: [
+          {
+            name: "Supabase",
+            icon: "supabase",
+          },
+          {
+            name: "Github",
+            icon: "github",
+          },
+           {
+            name: "PHP",
+            icon: "php",
+          },
+            {
+            name: "Python",
+            icon: "python",
+          },
+        ],
+        // optional: leave the array empty if you don't want to display images
+        images: [
+         
+           
+        ],
+      },
         
       {
         title: "Saas Builder/Support",
         description: (
-          <>Currently building next gen apps with Next.js + Framer. With my knowledge in engineering and IT support, I would serve as a bridge on both end to improve production and delivery speed by 35%.</>
+          <>Currently building next gen apps with my knowledge in engineering and IT support. Understanding clients needs and shipping would be frictionless.</>
         ),
         tags: [
           {
-            name: "JavaScript",
-            icon: "javascript",
+            name: "Customer Service",
+            icon: "globe",
           },
           {
             name: "Next.js",
-            icon: "nextjs",
+            icon: "globe",
           },
           {
             name: "IT Support",
@@ -220,12 +289,12 @@ const about: About = {
         ],
         // optional: leave the array empty if you don't want to display images
         images: [
-          {
-            src: "/images/projects/project-01/mc.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
+          // {
+          //   src: "/images/projects/project-01/mc.jpg",
+          //   alt: "Project image",
+          //   width: 16,
+          //   height: 9,
+          // },
         ],
       },
     ],
