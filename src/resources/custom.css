@@ -1,3 +1,12 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+[id] {
+  scroll-margin-top: 96px;
+}
+
 /* :root {
   /*
   /* Override default variables here */
@@ -67,3 +76,11 @@
   --scheme-neutral-600-50: rgba(137,152,159,0.5);
   /*
 }*/
+
+.shiny-outline {
+  border: 1px solid rgba(245, 166, 35, 0.42) !important;
+  box-shadow:
+    0 0 0 1px rgba(245, 166, 35, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 8px 24px rgba(245, 166, 35, 0.06);
+}

@@ -1,7 +1,27 @@
 @use "./breakpoints.scss" as breakpoints;
 
-@media (max-width: breakpoints.$s) {
-    .mobile {
+.footer {
+    border-top: 1px solid var(--neutral-alpha-weak);
+}
+
+.main {
+    min-width: 0;
+}
+
+.navigation {
+    row-gap: 8px;
+}
+
+.legal {
+    border-top: 1px solid var(--neutral-alpha-weak);
+    padding-top: 12px;
+}
+
+@media (max-width: breakpoints.$m) {
+    .main,
+    .legal {
+        flex-direction: column;
+        align-items: center;
         text-align: center;
     }
 }
