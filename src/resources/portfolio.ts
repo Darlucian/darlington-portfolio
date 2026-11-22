@@ -66,12 +66,12 @@ export const navigation = [
 
 export const hero = {
   name: "Iroegbu Darlington",
-  title: "AI Solutions Developer | Automation & AI Integration Specialist",
+  title: "Automation & AI Integration Specialist",
   eyebrow: "Iroegbu Darlington · AI Solutions Consultant",
-  headline: "I'm the guy that fixes and build your company at the same time.",
+  headline: "I fix what's slowing your business down, and build what it needs next.",
   headlineEmphasis: "automated systems",
   subline:
-    "AI solutions developer building automation, API integrations, AI-powered applications and AI product videos for startups, agencies and service businesses. Remote from Benin City, Nigeria (UTC+1, overlapping UK and European working hours).",
+    "I connect businesses' tools with automation and build custom AI software when off-the-shelf won't do. I think about the customer and pipeline, not only the code",
   lookingFor: "Open to AI, automation, junior full-stack, DevOps and cloud opportunities.",
   photo: { src: "/images/og/og-image.png", alt: "Iroegbu Darlington" },
   primaryCta: { label: "Let's Work Together", href: "#contact" },
