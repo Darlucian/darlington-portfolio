@@ -27,7 +27,7 @@ import {
   testimonials,
 } from "@/resources";
 import { DayCounter } from "@/components/DayCounter";
-import { PipelineVisual } from "@/components/PipelineVisual";
+// import { PipelineVisual } from "@/components/PipelineVisual";
 
 export async function generateMetadata() {
   return Meta.generate({
@@ -150,9 +150,9 @@ export default function Home() {
               )}
             </Column>
           </RevealFx>
-          <RevealFx translateY="16" delay={0.4} fillWidth>
+          {/* <RevealFx translateY="16" delay={0.4} fillWidth>
             <PipelineVisual />
-          </RevealFx>
+          </RevealFx> */}
         </Column>
       </Grid>
 

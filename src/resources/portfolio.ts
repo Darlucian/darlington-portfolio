@@ -300,7 +300,7 @@ export const projects: PortfolioProject[] = [
       "API and application connectivity",
       "Automation system design",
     ],
-    walkthroughVideo: "TODO",
+    walkthroughVideo: "https://drive.google.com/file/d/1o8vmYvfF3IMsJbp3KSYootDW2xXPmnqL/view?usp=sharing",
     screenshots: ["/images/projects/project-01/autom.jpg"],
     results: ["TODO"],
     workflowNodes: [
@@ -354,7 +354,7 @@ export const projects: PortfolioProject[] = [
     ],
     liveUrl: "https://brandify-jade.vercel.app/",
     codeUrl: "https://github.com/Darlucian/Brandify",
-    walkthroughVideo: "TODO",
+    walkthroughVideo: "https://lnkd.in/p/ehtwFEFG",
     screenshots: ["/images/projects/project-01/bra.jpg"],
     results: ["Live in production with early users"],
   },
