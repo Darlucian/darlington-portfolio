@@ -402,7 +402,7 @@ export const seo = {
     "AI solutions developer building business automation, Make.com and API integrations, AI-powered software and AI product videos for startups and agencies.",
   locale: "en_US",
   ogImage: "/images/og/home.jpg",
-  themeColor: "gold",
+  themeColor: "white",
 };
 
 export function isTodo(value: string | undefined): boolean {
